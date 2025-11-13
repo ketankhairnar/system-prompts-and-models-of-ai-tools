@@ -37,6 +37,23 @@
 
 ---
 
+## 🎓 Learning Hub
+
+**New!** Want to understand and apply these system prompts? Check out our comprehensive [**Learning Hub**](./_learning/) with:
+
+- 📘 **[Understanding System Prompts](./_learning/01-understanding-system-prompts.md)** - Learn what system prompts are and why they matter
+- 🔍 **[Common Patterns Analysis](./_learning/02-common-patterns.md)** - Discover recurring techniques across 30+ AI tools
+- ⚖️ **[Comparative Analysis](./_learning/03-comparative-analysis.md)** - See how different tools approach similar problems
+- ✨ **[Best Practices](./_learning/04-best-practices.md)** - Write better prompts and interact more effectively with AI
+- 🚀 **[Practical Applications](./_learning/05-practical-applications.md)** - Real-world use cases and workflows
+- 🧠 **[Advanced Techniques](./_learning/06-advanced-techniques.md)** - Expert-level patterns and cutting-edge strategies
+- 🎯 **[Exercises](./_learning/exercises/)** - Hands-on practice to reinforce learning
+- 📊 **[Case Studies](./_learning/case-studies/)** - Deep dives into specific tools and comparisons
+
+**[Start Learning →](./_learning/)**
+
+---
+
 ## ❤️ Support the Project
 
 If you find this collection valuable and appreciate the effort involved in obtaining and sharing these insights, please consider supporting the project. Your contribution helps keep this resource updated and allows for further exploration.
